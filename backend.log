@@ -14,3 +14,23 @@
 [2025-09-22T06:08:29.312Z] pjkpwpzllhddr3e436djgn - GET /health - IP: ::1
 [2025-09-22T06:08:29.314Z] pjkpwpzllhddr3e436djgn - GET /health - 200 - 2ms
 ::1 - - [22/Sep/2025:06:08:29 +0000] "GET /health HTTP/1.1" 200 105 "-" "curl/8.7.1"
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node src/server.ts`[39m
+🚀 Server running on port 5001
+📊 Environment: development
+🏥 Silver Platform Backend API
+📋 Health check: http://localhost:5001/health

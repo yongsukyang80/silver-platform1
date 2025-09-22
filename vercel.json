@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "name": "silver-platform-frontend",
+  "builds": [
+    {
+      "src": "frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/.*",
+      "dest": "/frontend/dist/index.html"
+    }
+  ]
+}
